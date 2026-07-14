@@ -1,0 +1,12 @@
+.venv/
+.env
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+node_modules/
+allure-results/
+allure-report/
+test-results/
+playwright-report/
+*.log
